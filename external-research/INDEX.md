@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-14 — CHECK-IN.** Watch list: fholger's Alan Wake VR released v2.0.1 (2026-11-13, in-game brightness works in VR) on top of v2.0.0; inbox drop sent.
+**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: fholger's Alan Wake VR v2; pointer in engine-research/inbox/.
+
+_Previous: **Last `/gr` pass: 2026-11-14 — CHECK-IN.** Watch list: fholger's Alan Wake VR released v2.0.1 (2026-11-13, in-game brightness works in VR) on top of v2.0.0; inbox drop sent._
 
 _Previous: **Last `/gr` pass: 2026-10-26 (estate sweep) — CHECK-IN.** Inbox empty; project paused for fholger's mod. Watch check: his v1.1.0 (2026-10-20) is still the newest; its notes fixed light-source bright spots, fog billboards and the vignette for stereo, the family of our frozen lamp-glow row; one topic._
 
