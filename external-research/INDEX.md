@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: fholger's Alan Wake VR v2; pointer in engine-research/inbox/.
+**Last `/gr` pass: 2026-12-12 — CHECK-IN.** Watch-list re-check only: fholger's Alan Wake VR still v2.0.1 (2026-11-13), nothing new.
+
+_Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: fholger's Alan Wake VR v2.0.1; pointer in engine-research/inbox/._
 
 _Previous: **Last `/gr` pass: 2026-11-14 — CHECK-IN.** Watch list: fholger's Alan Wake VR released v2.0.1 (2026-11-13, in-game brightness works in VR) on top of v2.0.0; inbox drop sent._
 
