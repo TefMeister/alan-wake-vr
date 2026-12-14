@@ -4,9 +4,14 @@ A VR conversion mod for **Alan Wake (2010)** by Remedy Entertainment — the
 goal is stereo rendering and 6DOF head tracking, and ultimately motion-
 controlled play, in the flashlight-and-shotgun psychological thriller.
 
-> **Status: work in progress.** A first VR build, 0.1.0 (2026-10-11), is on the
+> ### ⏸️ Paused (2026-10-25)
+>
+> **There is already a VR mod for Alan Wake: fholger's [Alan Wake VR](https://github.com/fholger/alanwake_vr)**
+> ([alanwake.vrmods.eu](https://alanwake.vrmods.eu/)), released and still being updated. Use that one.
+>
+> Our first VR build, 0.1.0 (2026-10-11), stays on the
 > [Releases page](https://github.com/TefMeister/alan-wake-vr/releases) as a pre-release: the picture reaches the
-> headset and head tracking works. Smoothing out the camera jitter comes next.
+> headset and head tracking works. Work on it is paused, not abandoned for technical reasons.
 
 ## What this will be
 
