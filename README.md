@@ -2,7 +2,7 @@
 
 > ### ⏸️ Paused (2026-10-25)
 >
-> **A VR mod for Alan Wake is on its way from fholger**, the maker of the open-source Crysis VR and Far Cry VR mods. It is still a work in progress: follow it at [fholger/alanwake_vr](https://github.com/fholger/alanwake_vr) and [alanwake.vrmods.eu](https://alanwake.vrmods.eu/). It works with the original Alan Wake, not the Remastered edition.
+> **There is already a VR mod for Alan Wake, by fholger**, the maker of the open-source Crysis VR and Far Cry VR mods. It is finished and out: get it at [fholger/alanwake_vr](https://github.com/fholger/alanwake_vr) or [alanwake.vrmods.eu](https://alanwake.vrmods.eu/). It works with the original Alan Wake, not the Remastered edition.
 >
 > Work on this project is paused. If it resumes, it will build on top of fholger's mod rather than compete with it. Everything here stays as it was for anyone who wants to read it.
 
