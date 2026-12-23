@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-12-12 — CHECK-IN.** Watch-list re-check only: fholger's Alan Wake VR still v2.0.1 (2026-11-13), nothing new.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty; watch check only: alanwake_vr unchanged since v2.0.1 (2026-11-13). Nothing new for our own work.
+
+_Previous: **Last `/gr` pass: 2026-12-12 — CHECK-IN.** Watch-list re-check only: fholger's Alan Wake VR still v2.0.1 (2026-11-13), nothing new._
 
 _Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: fholger's Alan Wake VR v2.0.1; pointer in engine-research/inbox/._
 
